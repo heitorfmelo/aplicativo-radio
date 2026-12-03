@@ -52,6 +52,23 @@ A coleta de dados foi projetada para entregar métricas acionáveis, e não apen
 
 ---
 
+## 🧩 O que o app entrega
+
+| Recurso | Na prática |
+|---|---|
+| 🔒 **Tela bloqueada** | Toca em segundo plano, com controles na notificação, nos fones e no **Android Auto** |
+| 📡 **Várias rádios** | Todas as rádios do grupo num app só, cada uma com as próprias cores e logo |
+| 🎵 **Tocando agora** | Música e artista em tempo real, com a capa do álbum buscada automaticamente |
+| 🔁 **Reconexão** | Reconecta sozinho quando o sinal cai e troca o stream sem atualizar o app |
+| 📞 **Ligações** | Pausa ou abaixa o volume quando chega uma ligação ou outro áudio e volta depois |
+| 📊 **Audiência** | Tempo de escuta e falhas de conexão medidos no Firebase |
+| 🎨 **Marca da emissora** | Nome, rádios, cores, redes sociais e ícone vêm de um arquivo de configuração por cliente |
+| 🏪 **Publicação** | Gerado e publicado na **Google Play** e na **App Store** com a conta da emissora |
+
+Licença acompanhada pela **[Nexora Licenças](https://github.com/heitorfmelo/nexora-licencas)**: se a central sair do ar, os ouvintes continuam ouvindo.
+
+---
+
 ## 🛠️ Stack Tecnológica
 
 *   **Framework:** Flutter SDK
