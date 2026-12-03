@@ -1,4 +1,6 @@
-# 📱 Aplicativo Rádio Multiplataforma e Áudio Simultâneo
+<a href="https://heitorfmelo.github.io"><img src="./assets/banner.svg" alt="Nexora Rádio" width="100%"></a>
+
+# 📻 Nexora Rádio · App Próprio para Emissoras
 
 ![Status](https://img.shields.io/badge/Status-Em_Produ%C3%A7%C3%A3o-success?style=for-the-badge)
 ![Flutter](https://img.shields.io/badge/Flutter-SDK-02569B?style=for-the-badge&logo=flutter&logoColor=white)
@@ -59,3 +61,19 @@ A coleta de dados foi projetada para entregar métricas acionáveis, e não apen
 
 ---
 *Este documento reflete a arquitetura de uma aplicação real em operação. Para discussões técnicas sobre a implementação da gerência de estado, integração nativa ou arquitetura do projeto, o autor está à disposição.*
+
+---
+
+<div align="center">
+
+### 💬 Quer o Nexora Rádio na sua empresa?
+
+Implantação com a cara da sua empresa e suporte direto comigo.
+
+<a href="https://wa.me/5579998500905?text=Ol%C3%A1%20Heitor%21%20Vi%20o%20Nexora%20R%C3%A1dio%20no%20GitHub%20e%20quero%20saber%20mais."><img src="https://img.shields.io/badge/Falar_no_WhatsApp-22ff88?style=for-the-badge&logo=whatsapp&logoColor=05030f"></a>
+<a href="https://heitorfmelo.github.io"><img src="https://img.shields.io/badge/Portfólio_3D-8b5cf6?style=for-the-badge&logo=threedotjs&logoColor=white"></a>
+<a href="https://github.com/heitorfmelo"><img src="https://img.shields.io/badge/Outros_produtos_Nexora-05030f?style=for-the-badge&logo=github&logoColor=00e5ff"></a>
+
+<sub>© Nexora Team · Heitor Freitas Melo · Todos os direitos reservados. Repositório vitrine: o código-fonte não é público.</sub>
+
+</div>
