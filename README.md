@@ -65,7 +65,13 @@ Licença acompanhada pela **[Nexora Licenças](https://github.com/heitorfmelo/ne
 
 ## ✅ Qualidade
 
-**78 testes automatizados**, revisados em dezembro de 2026. Testes do player, da reconexão, da licença e das telas, rodados com `flutter test`.
+**80 testes automatizados**, revisados em dezembro de 2026. Testes do player, da reconexão, da licença e das telas, rodados com `flutter test`.
+
+### 🆕 Novidades (dezembro de 2026)
+
+- Novo item no menu: "Apagar meus dados deste aparelho", que apaga o histórico, a última rádio e a escolha sobre estatísticas. A rádio continua tocando.
+- A capa de uma música já encontrada não é buscada de novo: menos consumo de internet e nada de bater no limite do serviço de capas.
+- Aviso de transmissão lenta: se a rádio demorar mais de 6 s para começar, a emissora fica sabendo (só com a permissão do ouvinte).
 
 ---
 
