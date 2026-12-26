@@ -9,7 +9,7 @@
 
 > Repositório vitrine. O código-fonte é privado. Aqui estão as telas, o que o app faz e as decisões técnicas.
 
-> Case real: este app nasceu do App Rádio Atalaia, que desenvolvi na TV Atalaia e que está publicado na Google Play e na App Store. [Ver o case](https://heitorfmelo.github.io/#atalaia)
+> Experiência real: na TV Atalaia, desenvolvi o App Rádio Atalaia, publicado na Google Play e na App Store. O Nexora Rádio é um produto próprio, que sai com a marca de cada emissora. [Ver o case](https://heitorfmelo.github.io/#atalaia)
 
 ---
 
