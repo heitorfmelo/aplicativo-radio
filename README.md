@@ -83,6 +83,23 @@ Painel e página de ouvir: `TypeScript` • `Next.js 16` • `React 19` • `Nes
 
 ---
 
+## O comercial
+
+<table>
+<tr>
+<td width="34%" valign="top"><a href="https://www.instagram.com/_nexorateam/"><img src="docs/telas/comercial.jpg" alt="Capa do comercial do Nexora Rádio" width="100%"></a></td>
+<td valign="middle">
+
+O comercial se passa dentro de uma rádio e mostra o aplicativo com a marca da emissora e o painel que a equipe usa para cuidar da programação, dos recados e da audiência.
+
+Fiz o vídeo do roteiro ao som: cenário, luz e câmera em 3D no Blender, e a tela é a do sistema funcionando, com dados fictícios.
+
+[Assistir no Instagram @_nexorateam](https://www.instagram.com/_nexorateam/)
+
+</td>
+</tr>
+</table>
+
 ## Qualidade
 
 298 testes automatizados (100 no app e 198 no painel), rodados em dezembro de 2026: player, reconexão, licença, telas, audiência e transmissão. No painel, fiz 86 tentativas de ataque, todas barradas.
